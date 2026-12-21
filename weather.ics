@@ -6,36 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:기상청 날씨
 X-WR-TIMEZONE:Asia/Seoul
 BEGIN:VEVENT
-SUMMARY:⛅ 1°C/1°C 🟡🟡
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
-DTSTAMP:20261221T085029Z
-UID:20261221@short_summary
-DESCRIPTION:📍 비신힐스테이트 날씨 (위경도 37.396\, 126.928)
- \n\n⛅ 지금 날씨: 구름많음\n기온: 1°C (🥶 추워요)\n최고
-  온도: 1°C / 최저 온도: 1°C\n습도: 85%\n바람: 1.1 m/s (실바
- 람 — 연기가 천천히 흐름) (남남동쪽에서) \n오늘은 ☀
- ️ 우산 안 챙겨도 OK (비올 확률 20%)\n다음 비🌧 : 예보 
- 기간 내 강수 없음\n\n🙂 오늘 공기는 보통이에요\n미세
- 먼지 (PM10): 42.1 ㎍/㎥ (🟡 보통)\n초미세먼지 (PM2.5): 24.5 
- ㎍/㎥ (🟡 보통)\n오존(O₃): 0.0 ppm (🟢 좋음)\n\n☀️ 내
- 일은?\n최고 6°C (🥶 추워요) / 최저 -1°C (❄️ 매우 추워
- 요)\n오전: ⛅ 구름많음 / 오후: ⛅ 구름많음\n\n☀️ 오늘
-  해는?\n🌅 일출: 오늘 07:42\n🌇 일몰: 오늘 17:17\n🌆 시
- 민박명: 오늘 07:13 ~ 오늘 17:47\n🌃 천문박명: 오늘 06:08 ~ 
- 오늘 18:51\n\n🌔 달은?\n위상: 하현전 차오름달 (조도 89%)\
- n🌒 월출: 오늘 14:22\n🌘 월몰: 내일 05:34\n\n🌌 은하수 
- 추적\n🔭 지금 상황: 관측불가 — 지평선 아래 (고도 -11.
- 9°)\n달 고도: 37.7°\n⏰ 오늘 밤 관측 가능 시간대: 오늘 1
- 8:51 ~ 내일 06:08\n\n⏱ 시간별 상세\n[18시] ⛅ 구름많음 1°C
-  (💧85% 🚩1.1m/s)\n[19시] ⛅ 구름많음 1°C (💧85% 🚩1.3m/s)\
- n[20시] ☁️ 흐림 1°C (💧85% 🚩1.2m/s)\n[21시] ☁️ 흐림 1
- °C (💧90% 🚩1.1m/s)\n[22시] ☁️ 흐림 1°C (💧90% 🚩1.2m/s)\
- n[23시] ☁️ 흐림 1°C (💧90% 🚩1.1m/s)\n\n📊 최종 업데이
- 트: 2026-12-21 17:50:29 (KST)
-LOCATION:비신힐스테이트
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:☀️ -1°C/6°C 🟠🟠
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
@@ -125,53 +95,63 @@ DESCRIPTION:[오전] ☁️ 흐림 (☔30%)\n[오후] ☀️ 맑음 (☔30
 LOCATION:비신힐스테이트
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ -8/-3°C
+SUMMARY:☀️ -10/-6°C
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-DTSTAMP:20261221T085029Z
+DTSTAMP:20261221T201319Z
 UID:20261226@mid
 DESCRIPTION:[오전] ☀️ 맑음 (☔10%)\n[오후] ☀️ 맑음 (☔10
- %)\n\n최종 업데이트: 2026-12-21 17:50:29 (KST)
+ %)\n\n최종 업데이트: 2026-12-22 05:13:19 (KST)
 LOCATION:비신힐스테이트
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ -10/-3°C
+SUMMARY:⛅ -10/-2°C
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261221T085029Z
+DTSTAMP:20261221T201319Z
 UID:20261227@mid
-DESCRIPTION:[오전] ☀️ 맑음 (☔10%)\n[오후] ☀️ 맑음 (☔10
- %)\n\n최종 업데이트: 2026-12-21 17:50:29 (KST)
+DESCRIPTION:[오전] ☀️ 맑음 (☔10%)\n[오후] ⛅ 구름많음 (
+ ☔10%)\n\n최종 업데이트: 2026-12-22 05:13:19 (KST)
 LOCATION:비신힐스테이트
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ -9/-1°C
+SUMMARY:☀️ -8/1°C
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-DTSTAMP:20261221T085029Z
+DTSTAMP:20261221T201319Z
 UID:20261228@mid
-DESCRIPTION:[종일] ☀️ 맑음 (☔10%)\n\n최종 업데이트: 2026-1
- 2-21 17:50:29 (KST)
+DESCRIPTION:[오전] ⛅ 구름많음 (☔10%)\n[오후] ☀️ 맑음 (
+ ☔10%)\n\n최종 업데이트: 2026-12-22 05:13:19 (KST)
 LOCATION:비신힐스테이트
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:☀️ -7/1°C
+SUMMARY:☀️ -6/1°C
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
-DTSTAMP:20261221T085029Z
+DTSTAMP:20261221T201319Z
 UID:20261229@mid
 DESCRIPTION:[종일] ☀️ 맑음 (☔10%)\n\n최종 업데이트: 2026-1
- 2-21 17:50:29 (KST)
+ 2-22 05:13:19 (KST)
 LOCATION:비신힐스테이트
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:☀️ -5/1°C
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-DTSTAMP:20261221T085029Z
+DTSTAMP:20261221T201319Z
 UID:20261230@mid
 DESCRIPTION:[종일] ☀️ 맑음 (☔10%)\n\n최종 업데이트: 2026-1
- 2-21 17:50:29 (KST)
+ 2-22 05:13:19 (KST)
+LOCATION:비신힐스테이트
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:☀️ -6/1°C
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261221T201319Z
+UID:20261231@mid
+DESCRIPTION:[종일] ☀️ 맑음 (☔10%)\n\n최종 업데이트: 2026-1
+ 2-22 05:13:19 (KST)
 LOCATION:비신힐스테이트
 END:VEVENT
 END:VCALENDAR
